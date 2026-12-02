@@ -25,7 +25,7 @@
 <p>Son güncelleme: 2 Aralık 2026<br>
 Veri sorumlusu / geliştirici: Nazır Can ALADAĞ, Yavuz Selim Mah. 573. Cad. No:3 C Blok, 06827 Etimesgut/Ankara, Türkiye<br>
 İletişim: <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a><br>
-Kullanım koşulları: <a href="https://shadowsquirrel.github.io/gardenia/terms.html">Hizmet Şartları</a></p>
+Kullanım koşulları: <a href="terms.html">Hizmet Şartları</a></p>
 
 <h2>1. Özet</h2>
 <ul>
@@ -50,6 +50,7 @@ Kullanım koşulları: <a href="https://shadowsquirrel.github.io/gardenia/terms.
   <li><b>Bildirimler.</b> İzin verirseniz oyun hatırlatma bildirimi gönderir. Bildirimler cihazda planlanır; sunucumuza veri gitmez. İzni iPhone Ayarları'ndan kapatabilirsiniz.</li>
   <li><b>Verilerin silinmesi.</b> Oyun kaydı uygulamayı silince cihazdan silinir. iCloud kullanımınızı iPhone Ayarları &gt; adınız &gt; iCloud bölümünden, Game Center verilerinizi iPhone Ayarları &gt; Game Center'dan yönetebilirsiniz; iCloud'daki kopyanın silinmesiyle ilgili yardım için bize yazabilirsiniz. Bizde saklanan kişisel veri yoktur. Google'ın reklam verileri için: <a href="https://myadcenter.google.com">myadcenter.google.com</a></li>
   <li><b>KVKK aktarım bilgisi (iOS).</b> iOS sürümünde reklam verileri Google'a (8. bölümdeki (a) maddesi), satın alma işlemleri, iCloud kullanıyorsanız oyun kaydının iCloud kopyası ve Game Center'a bağlandıysanız başarı ve puanlarınız Apple'a (Apple Inc., ABD ve Apple Distribution International Ltd., İrlanda) iletilir. Firebase, Google Play Games ve Google Play verisi yoktur.</li>
+  <li><b>Yaş aralığı (Apple).</b> Yasanın gerektirdiği bölgelerde (şimdilik bazı ABD eyaletleri) Apple, sizin ya da ebeveyninizin onayıyla uygulamaya yalnız bir yaş aralığı bildirir (13 yaş altı / 13–17 / 18 ve üzeri); doğum tarihiniz ya da tam yaşınız bildirilmez. Bu bilgi yalnız yaşa uygun erişim için kullanılır: 13 yaşın altındaysa oyun açılmaz, 13–17 ise reklam istekleri kişiselleştirilmemiş gönderilir. Bilgi saklanmaz (yalnız uygulama açıkken bellekte tutulur), bize ya da üçüncü taraflara gönderilmez, reklam ve analitik için kullanılmaz. Diğer bölgelerde bu soru hiç sorulmaz.</li>
   <li><b>Çocuklar.</b> Gardenia 13 yaşından küçükler için tasarlanmamıştır.</li>
   <li><b>İletişim.</b> <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a></li>
 </ul>
@@ -87,7 +88,7 @@ Kullanım koşulları: <a href="https://shadowsquirrel.github.io/gardenia/terms.
 </ul>
 
 <h2>4. Satın almalar — Google Play Faturalandırma</h2>
-<p>Satın almalar Google Play üzerinden yapılır. Kart veya ödeme bilgilerinizi göremeyiz ve saklamayız. Uygulama yalnızca satın alma sonucunu (ürün kimliği ve satın alma jetonu) alır ve ürünü vermek için cihazınızda kullanır. İade ve ödeme işlemleri Google Play koşullarına tabidir; ayrıntılar <a href="https://shadowsquirrel.github.io/gardenia/terms.html">Hizmet Şartları</a>'nda.</p>
+<p>Satın almalar Google Play üzerinden yapılır. Kart veya ödeme bilgilerinizi göremeyiz ve saklamayız. Uygulama yalnızca satın alma sonucunu (ürün kimliği ve satın alma jetonu) alır ve ürünü vermek için cihazınızda kullanır. İade ve ödeme işlemleri Google Play koşullarına tabidir; ayrıntılar <a href="terms.html">Hizmet Şartları</a>'nda.</p>
 <p><b>Satın alma doğrulama sunucusu (şu an kullanılmıyor):</b> Geliştirici, iade edilen veya geçersiz satın almaları tespit etmek için Google Cloud üzerinde küçük bir sunucu çalıştırır (Cloud Functions ve Cloud Firestore, europe-west1 bölgesi, Belçika; Google, geliştirici adına işler). Uygulamanın bugünkü sürümleri (1.5.30 dahil) bu sunucuya <b>hiç bağlanmaz</b>; bağlanan bir sürüm çıkmadan önce bu metin güncellenir. Bağlandığında: (a) satın almadan sonra, oyun açılışında veya oyuna dönüşte (en sık 12 saatte bir, en çok 30 gün) <b>ürün kimliği ve satın alma jetonu</b> sunucuya gönderilir; sunucu bunları yalnız satın almanın geçerli olup olmadığını Google Play'e sormak için kullanır, jetonu saklamaz. (b) Sunucu günde bir kez Google Play'den son 30 günde iade edilen satın almaların listesini alır ve jetonların yalnız <b>tek yönlü kısaltılmış özetini</b> (SHA-256) en çok 400 gün saklar; uygulama bu listeyi indirip kendi satın almalarıyla <b>cihazınızda</b> karşılaştırır ve iade edilen bir satın almanın verdiği elmas ve öğeleri geri alabilir. (c) Her istekte (iade listesi satın alma yapmamış oyuncuların cihazından da indirilir) Google Cloud, IP adresi, zaman ve cihaz/uygulama bilgisi gibi teknik istek kayıtlarını tutar (Google Cloud Logging, 30 gün); kötüye kullanımı sınırlamak için IP adresi ayrıca sunucu kopyası çalıştığı sürece yalnız bellekte tutulur, kalıcı kayda yazılmaz. Sunucuda hesap, ad, e-posta veya reklam kimliği yoktur. <b>Türkiye'deki cihazlar</b>, Türkçe standart sözleşme imzalanıp Kişisel Verileri Koruma Kurumu'na bildirilene kadar bu sunucuya istek göndermez.</p>
 
 <h2>5. Google Play Games Services (isteğe bağlı)</h2>
@@ -185,7 +186,7 @@ Kullanım koşulları: <a href="https://shadowsquirrel.github.io/gardenia/terms.
 <p>Last updated: 2 December 2026<br>
 Controller / developer: Nazır Can ALADAĞ, Yavuz Selim Mah. 573. Cad. No:3 Block C, 06827 Etimesgut/Ankara, Türkiye<br>
 Contact: <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a><br>
-Terms: <a href="https://shadowsquirrel.github.io/gardenia/terms.html#en">Terms of Service</a></p>
+Terms: <a href="terms.html#en">Terms of Service</a></p>
 
 <h2>1. Summary</h2>
 <ul>
@@ -209,6 +210,7 @@ Terms: <a href="https://shadowsquirrel.github.io/gardenia/terms.html#en">Terms o
   <li><b>Ad consent.</b> In the European Economic Area, the United Kingdom and Switzerland a consent form is shown on first launch; you can change your choice any time in Settings &gt; Privacy options. In Türkiye, Brazil, South Korea and the United Kingdom ads are always non-personalised.</li>
   <li><b>Notifications.</b> If you allow them, the game sends reminder notifications. They are scheduled on your device; nothing is sent to our servers. You can turn them off in iPhone Settings.</li>
   <li><b>Deleting your data.</b> Game data is removed from the device when you delete the app. You can manage your iCloud usage in iPhone Settings &gt; your name &gt; iCloud and your Game Center data in iPhone Settings &gt; Game Center; for help deleting the iCloud copy, write to us. We hold no personal data about you. For Google's advertising data see <a href="https://myadcenter.google.com">myadcenter.google.com</a></li>
+  <li><b>Age range (Apple).</b> In regions where the law requires it (currently some US states), Apple shares only an age range with the app (under 13 / 13–17 / 18 or over), with your consent or your parent's; your date of birth or exact age is never shared. The app uses it only for age-appropriate access: under 13 the game does not open, and for ages 13–17 ad requests are always non-personalised. The age range is not stored (it is kept in memory only while the app is open), is not sent to us or to any third party, and is not used for advertising or analytics. In other regions the question is never asked.</li>
   <li><b>Children.</b> Gardenia is not intended for children under 13.</li>
   <li><b>Contact.</b> <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a></li>
 </ul>
@@ -246,7 +248,7 @@ Terms: <a href="https://shadowsquirrel.github.io/gardenia/terms.html#en">Terms o
 </ul>
 
 <h2>4. Purchases — Google Play Billing</h2>
-<p>Purchases are processed by Google Play. We never see or store your card or payment details. The app only receives the purchase result (product ID and purchase token) and uses it on your device to grant the item. Refunds and payments follow Google Play's terms; see the <a href="https://shadowsquirrel.github.io/gardenia/terms.html#en">Terms of Service</a>.</p>
+<p>Purchases are processed by Google Play. We never see or store your card or payment details. The app only receives the purchase result (product ID and purchase token) and uses it on your device to grant the item. Refunds and payments follow Google Play's terms; see the <a href="terms.html#en">Terms of Service</a>.</p>
 <p><b>Purchase verification server (not in use yet):</b> to detect refunded or invalid purchases, the developer runs a small server on Google Cloud (Cloud Functions and Cloud Firestore, europe-west1 region, Belgium; Google processes the data on the developer's behalf). Current versions of the app (including 1.5.30) <b>do not connect to this server at all</b>; this policy will be updated before a version that connects is released. Once connected: (a) after a purchase, when the game starts or returns to the foreground (at most every 12 hours, for up to 30 days), the <b>product ID and purchase token</b> are sent to the server, which uses them only to ask Google Play whether the purchase is valid; the token is not stored. (b) Once a day the server fetches from Google Play the list of purchases refunded in the last 30 days and keeps only a <b>one-way shortened hash</b> (SHA-256) of each token for at most 400 days; the app downloads this list, compares it with its own purchases <b>on your device</b>, and may remove the gems and items granted by a refunded purchase. (c) For each request (the refund list is downloaded by players who have not bought anything as well) Google Cloud keeps technical request logs such as IP address, time and device/app information (Google Cloud Logging, 30 days); to limit abuse, the IP address is also kept only in the server's memory while a server instance is running and is never written to permanent storage. The server holds no accounts, names, email addresses or advertising IDs. <b>Devices in Türkiye</b> send no requests to this server until the Turkish standard contract has been signed and notified to the Turkish Personal Data Protection Authority.</p>
 
 <h2>5. Google Play Games Services (optional)</h2>
@@ -321,6 +323,7 @@ Terms: <a href="https://shadowsquirrel.github.io/gardenia/terms.html#en">Terms o
 
 <h2>個人情報の取扱いについて（日本の利用者の方へ）</h2>
 <p>本アプリは、広告配信のため、広告ID・IPアドレス・広告の閲覧やタップなどの情報を Google LLC（米国）に提供します。同意いただいた場合（地域により異なります）、個人を特定しない利用統計とクラッシュレポートを Google Firebase（Google LLC、米国）に送信します。Google Play ゲームに接続した場合（任意）、実績・クラシックモードのハイスコア・セーブデータがお客様の Google アカウントの Play ゲームに保存されます。米国には日本の個人情報保護法と同等の包括的な連邦法はありませんが、Google は独自のプライバシー保護の取り組みと契約上の措置を講じています。本ポリシーと利用規約は GitHub Pages（GitHub, Inc.、米国）で公開しており、これらのページを開くと IP アドレスとブラウザ情報が GitHub に送信されます。開示・訂正・利用停止・削除のご請求は aladagnazircan@gmail.com までご連絡ください。</p>
+<p><b>iOS版（iPhone、App Store）について：</b>上記のうち Google Firebase、Google Play ゲーム、Google Play の課金は Android 版のみで、iOS版では使用しません。iOS版の広告は Google AdMob が配信し、IPアドレスから推定されるおおよその位置情報、端末またはアプリに紐づく識別子、広告の閲覧やタップ、診断情報が Google LLC（米国）に提供されます。Apple の広告識別子（IDFA）は取得せず、他社のアプリやウェブサイトを横断した追跡は行いません。アプリ内課金は Apple の App Store の決済システムで処理され、当方が支払情報を取得・保存することはありません。iCloud が有効な場合、セーブデータのコピーがお客様ご自身の iCloud に保存されます（開発者はアクセスできません）。Game Center に接続した場合（任意）、実績とクラシックモードのハイスコアがお客様の Apple Account の Game Center プロフィールに送信されます。これらのデータは Apple（Apple Inc.、米国）が管理します（<a href="https://www.apple.com/legal/privacy/">Apple プライバシーポリシー</a>）。法令で求められる地域では、Apple から年齢範囲（13歳未満／13〜17歳／18歳以上）のみを受け取ることがあります。これは年齢に応じた利用制限のためだけに使用し、保存も第三者への提供も行いません。</p>
 <h2>特定商取引法に基づく表記</h2>
 <p>販売事業者：Nazır Can ALADAĞ（個人）<br>所在地：Yavuz Selim Mah. 573. Cad. No:3 C Blok, 06827 Etimesgut/Ankara, Türkiye<br>電話番号：ご請求があった場合、遅滞なく開示いたします<br>メールアドレス：aladagnazircan@gmail.com<br>販売価格：各商品の購入画面に表示される価格（税込）<br>商品代金以外に必要な料金：インターネット接続に必要な通信料<br>支払方法：Google Play または App Store が提供する決済方法<br>支払時期・引渡時期：購入手続きの完了時に決済され、直ちにアプリ内に反映されます<br>返品・キャンセル：デジタルコンテンツの性質上、購入後の返品・キャンセルはお受けできません。返金は Google Play または Apple の返金ポリシーに従います<br>動作環境：Android 7.0 以上 / iOS 15 以上</p>
 
@@ -331,6 +334,7 @@ Terms: <a href="https://shadowsquirrel.github.io/gardenia/terms.html#en">Terms o
 <b>맞춤형 광고:</b> 대한민국에서는 모든 광고가 맞춤형이 아닌 광고로 요청됩니다(행태 정보에 기반한 맞춤형 광고를 하지 않습니다).<br>
 <b>보유 기간:</b> 개발자는 이 정보를 자체 서버에 보관하지 않습니다. Google은 자체 보관 정책에 따릅니다(Firebase Analytics 2개월, Crashlytics 90일). 게임 진행 데이터는 기기에 저장되며 앱 삭제 또는 설정 &gt; 진행 초기화 시 삭제됩니다. Play 게임 클라우드 저장 데이터는 Play 게임 앱 &gt; 설정에서 삭제할 수 있습니다.<br>
 <b>국외 이전:</b> 이전받는 자: Google LLC (미국, 연락처: https://support.google.com/policies). 이전 항목: 위 처리 항목. 이전 시기 및 방법: 앱 이용 시 네트워크를 통해 수시로 전송. 목적 및 보유 기간: 광고 제공·측정, 통계 및 오류 분석, Google 정책에 따름. 거부 방법: 기기 설정에서 광고 ID를 삭제하거나 재설정할 수 있으며, 거부하더라도 게임은 이용할 수 있습니다. 개인정보 처리방침·이용약관 페이지는 GitHub Pages(GitHub, Inc., 미국)에서 제공되며, 페이지를 열면 IP 주소와 브라우저 정보가 GitHub로 전송됩니다.<br>
+<b>iOS 버전(iPhone, App Store):</b> 위 내용 중 Google Firebase, Google Play 게임, Google Play 결제는 Android 버전에만 해당하며 iOS 버전에서는 사용하지 않습니다. iOS 버전의 광고는 Google AdMob이 제공하며, IP 주소로 추정한 대략적인 위치, 기기 또는 앱에 연결된 식별자, 광고 이용 기록, 진단 정보가 Google LLC(미국)로 전송됩니다. Apple 광고 식별자(IDFA)는 요청하지 않으며 다른 회사의 앱과 웹사이트에 걸친 추적을 하지 않습니다. 앱 내 구입은 Apple의 App Store 결제 시스템으로 처리되며 개발자는 결제 정보를 수집하거나 보관하지 않습니다. iCloud가 켜져 있으면 게임 저장 데이터의 사본이 이용자 본인의 iCloud에 저장됩니다(개발자는 접근할 수 없습니다). Game Center에 연결한 경우(선택 사항) 업적과 클래식 모드 최고 점수가 이용자의 Apple 계정에 연결된 Game Center 프로필로 전송됩니다. 이전받는 자: Apple Inc.(미국, <a href="https://www.apple.com/legal/privacy/">Apple 개인정보 처리방침</a>); 이전 시기 및 방법: 구입, iCloud 저장, Game Center 이용 시 네트워크를 통해 전송; 보유 기간: Apple 정책에 따름. iCloud 사본은 iPhone 설정 &gt; 이용자 이름 &gt; iCloud에서, Game Center 데이터는 iPhone 설정 &gt; Game Center에서 관리할 수 있습니다. 법률이 요구하는 지역에서는 Apple로부터 연령대(13세 미만 / 13~17세 / 18세 이상)만 전달받을 수 있으며, 연령에 맞는 이용 제한을 위해서만 사용하고 저장하거나 제3자에게 제공하지 않습니다.<br>
 <b>이용자의 권리:</b> 개인정보 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다.<br>
 <b>개인정보 보호책임자:</b> Nazır Can ALADAĞ, aladagnazircan@gmail.com</p>
 </body>
