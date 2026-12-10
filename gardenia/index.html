@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gardenia: Block Puzzle — Free on Google Play</title>
-<meta name="description" content="Block puzzle meets garden makeover. Chain combos, clear lines and restore 11 gardens. Free on Google Play.">
+<title>Gardenia: Block Puzzle — Free on Google Play &amp; App Store</title>
+<meta name="description" content="Block puzzle meets garden makeover. Chain combos, clear lines and restore 11 gardens. Free on Google Play and the App Store.">
 <meta property="og:title" content="Gardenia: Block Puzzle">
-<meta property="og:description" content="Block puzzle meets garden makeover. Free on Google Play.">
+<meta property="og:description" content="Block puzzle meets garden makeover. Free on Google Play and the App Store.">
 <meta property="og:image" content="https://shadowsquirrel.github.io/gardenia/icon.png">
 <link rel="icon" href="icon.png">
 <style>
@@ -22,6 +22,7 @@
   a.btn { display: block; padding: 17px 20px; border-radius: 16px; font-size: 19px; font-weight: 700; text-decoration: none;
           color: #1d2c57; background: linear-gradient(#ffe27a, #f5b52a); box-shadow: 0 6px 0 #b9790f, 0 10px 24px rgba(0,0,0,.35); }
   a.btn:active { transform: translateY(3px); box-shadow: 0 3px 0 #b9790f; }
+  a.btn + a.btn { margin-top: 14px; }
   p.alt { margin: 22px 0 0; font-size: 14px; color: #aebfe6; line-height: 1.5; }
   p.alt b { color: #fff; }
   footer { margin-top: 28px; font-size: 12px; color: #8ea0cc; }
@@ -34,7 +35,8 @@
   <h1>Gardenia: Block Puzzle</h1>
   <p class="tag" id="tag">Block puzzle meets garden makeover 🌸<br>Chain combos, clear lines, restore 11 gardens.</p>
   <a class="btn" id="go" href="https://play.google.com/store/apps/details?id=com.blokbahce.game">Get it free on Google Play</a>
-  <p class="alt" id="alt">Button not working? Open the <b>Play Store</b> app and search <b>Gardenia Block Puzzle</b>.</p>
+  <a class="btn" id="ios" href="https://apps.apple.com/app/id6842048172">Get it free on the App Store</a>
+  <p class="alt" id="alt">Button not working? Open <b>Google Play</b> or the <b>App Store</b> and search <b>Gardenia Block Puzzle</b>.</p>
   <footer><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></footer>
 </main>
 <script>
@@ -47,16 +49,33 @@
   var web = 'https://play.google.com/store/apps/details?id=' + PKG + '&referrer=' + encodeURIComponent(ref) + '&utm_source=' + src + '&utm_campaign=' + camp;
   var go = document.getElementById('go');
   go.href = web;
-  if ((navigator.language || '').toLowerCase().indexOf('tr') === 0) {
+  var ios = document.getElementById('ios');
+  var IOS_URL = 'https://apps.apple.com/app/id6842048172';
+  var ua = navigator.userAgent || '';
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = !isIOS && /android/i.test(ua);
+  var tr = (navigator.language || '').toLowerCase().indexOf('tr') === 0;
+  if (tr) {
     document.documentElement.lang = 'tr';
     document.getElementById('tag').innerHTML = 'Blok bulmaca + bahçe yenileme 🌸<br>Kombo yap, satırları temizle, 11 bahçeyi onar.';
     go.textContent = "Google Play'den ücretsiz indir";
-    document.getElementById('alt').innerHTML = 'Düğme açılmazsa <b>Play Store</b> uygulamasında <b>Gardenia Block Puzzle</b> diye ara.';
+    ios.textContent = "App Store'dan ücretsiz indir";
+    document.getElementById('alt').innerHTML = 'Düğme açılmazsa <b>Google Play</b> ya da <b>App Store</b> uygulamasında <b>Gardenia Block Puzzle</b> diye ara.';
   }
-  if (/android/i.test(navigator.userAgent)) {
+  if (isIOS) {
+    go.parentNode.insertBefore(ios, go);
+    document.getElementById('alt').innerHTML = tr
+      ? 'Düğme açılmazsa <b>App Store</b> uygulamasında <b>Gardenia Block Puzzle</b> diye ara.'
+      : 'Button not working? Open the <b>App Store</b> app and search <b>Gardenia Block Puzzle</b>.';
+    if (!q.has('stay')) setTimeout(function () { location.href = IOS_URL; }, 400);
+  }
+  if (isAndroid) {
     var intent = 'intent://details?id=' + PKG + '&referrer=' + encodeURIComponent(ref) +
       '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' + encodeURIComponent(web) + ';end';
     go.href = intent;
+    document.getElementById('alt').innerHTML = tr
+      ? 'Düğme açılmazsa <b>Play Store</b> uygulamasında <b>Gardenia Block Puzzle</b> diye ara.'
+      : 'Button not working? Open the <b>Play Store</b> app and search <b>Gardenia Block Puzzle</b>.';
     if (!q.has('stay')) setTimeout(function () { location.href = intent; }, 400);
   }
 })();
