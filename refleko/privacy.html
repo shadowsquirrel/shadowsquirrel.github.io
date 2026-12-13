@@ -19,7 +19,7 @@
 <p class="lang"><a href="#tr">Türkçe</a> · <a href="#en">English</a> · <a href="#ios">iOS (TR)</a> · <a href="#ios-en">iOS (EN)</a> · <a href="kvkk.html">KVKK Aydınlatma Metni</a></p>
 
 <h1 id="tr">Refleko — Gizlilik Politikası</h1>
-<p>Son güncelleme: 13 Aralık 2026<br>
+<p>Son güncelleme: 14 Aralık 2026<br>
 Veri sorumlusu / geliştirici: Nazır Can ALADAĞ, Yavuz Selim Mah. 573. Cad. No:3 C Blok D:21, 06827 Etimesgut/Ankara, Türkiye<br>
 İletişim: <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a></p>
 
@@ -31,6 +31,7 @@ Veri sorumlusu / geliştirici: Nazır Can ALADAĞ, Yavuz Selim Mah. 573. Cad. No
   <li>Ücretsiz oyun <b>reklamlarla (Google AdMob)</b> desteklenir. Reklam gösterimi için Google, cihazınızdan bazı verileri toplar (3. bölüm). <b>Türkiye, Brezilya, Güney Kore ve Birleşik Krallık'ta reklamlar hiçbir zaman kişiselleştirilmez.</b></li>
   <li>İsteğe bağlı <b>"Reklamları kaldır"</b> ve <b>özel top tasarımı</b> satın alımları Android'de Google Play, iPhone'da App Store üzerinden yapılır (4. bölüm ve iOS bölümü).</li>
   <li>Google Play Games / Game Center yalnız sıralamaya (günlük meydan okuma ve Işık Testi) katılmayı seçerseniz kullanılır (5. bölüm).</li>
+  <li>İsteğe bağlı günlük hatırlatma bildirimi <b>yalnız cihazınızda</b> planlanır; sunucu kullanılmaz (6. bölüm).</li>
   <li>Verilerin hangi şirketlere, ne için aktarıldığı 8. bölümdedir. <b>KVKK Aydınlatma Metni ayrı bir belgedir:</b> <a href="kvkk.html">KVKK Aydınlatma Metni</a>.</li>
   <li>Uygulama 13 yaş ve üzeri kullanıcılar içindir; çocuklara yönelik değildir (11. bölüm).</li>
 </ul>
@@ -86,9 +87,11 @@ Veri sorumlusu / geliştirici: Nazır Can ALADAĞ, Yavuz Selim Mah. 573. Cad. No
   <tr><th>AD_ID, ACCESS_ADSERVICES_*</th><td>Reklam kimliği ve Android reklam gizliliği API'leri (Google Mobile Ads SDK)</td></tr>
   <tr><th>com.android.vending.BILLING</th><td>Uygulama içi satın alma ("Reklamları kaldır", top tasarımları)</td></tr>
   <tr><th>VIBRATE</th><td>Dokunuşlarda titreşim (Ayarlar'dan kapatılabilir)</td></tr>
-  <tr><th>WAKE_LOCK</th><td>Reklam SDK'sının arka plan iş zamanlayıcısı (Android WorkManager); oyun bildirim göndermez</td></tr>
+  <tr><th>POST_NOTIFICATIONS</th><td>İsteğe bağlı günlük hatırlatma bildirimi (Android 13+; yalnız siz açarsanız sorulur)</td></tr>
+  <tr><th>RECEIVE_BOOT_COMPLETED, WAKE_LOCK</th><td>Planlanmış hatırlatmaların telefon yeniden başlayınca korunması ve gösterilmesi; WAKE_LOCK ayrıca reklam SDK'sının arka plan iş zamanlayıcısı (Android WorkManager)</td></tr>
 </table>
-<p>Konum, kamera, mikrofon, kişiler veya dosya izni istenmez.</p>
+<p>Konum, kamera, mikrofon, kişiler veya dosya izni istenmez. Tam zamanlı alarm izni ("Alarmlar ve hatırlatıcılar") kullanılmaz.</p>
+<p><b>Günlük hatırlatma (isteğe bağlı):</b> İsterseniz Refleko akşam 19:00 civarında günün meydan okuması için günde bir kez yerel bildirim gösterir (ör. seri veya rekor hatırlatması). Bildirim <b>tamamen cihazınızda</b> planlanır ve gösterilir; sunucu, itme bildirimi (push) hizmeti veya hesap kullanılmaz, hiçbir veri aktarılmaz. Android 13+ ve iPhone'da sistem izin penceresi yalnız siz "Hatırlat" dediğinizde ya da Ayarlar'dan açtığınızda gösterilir; izni reddederseniz oyun aynı şekilde çalışır. Dilediğiniz an Ayarlar → Günlük hatırlatma'dan veya telefonun ayarlarından kapatabilirsiniz.</p>
 
 <h2>7. Paylaşım düğmesi</h2>
 <p>"Paylaş" düğmesi yalnızca skorunuzu içeren bir metni telefonunuzun paylaşım menüsüne verir; nerede paylaşılacağını siz seçersiniz. Oyun bu metni kendisi hiçbir yere aktarmaz.</p>
@@ -127,7 +130,7 @@ Veri sorumlusu / geliştirici: Nazır Can ALADAĞ, Yavuz Selim Mah. 573. Cad. No
 <hr>
 
 <h1 id="en">Refleko — Privacy Policy</h1>
-<p>Last updated: 13 December 2026<br>
+<p>Last updated: 14 December 2026<br>
 Controller / developer: Nazır Can ALADAĞ, Yavuz Selim Mah. 573. Cad. No:3 C Blok D:21, 06827 Etimesgut/Ankara, Türkiye<br>
 Contact: <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a></p>
 
@@ -139,6 +142,7 @@ Contact: <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a><
   <li>The free game is supported by <b>ads (Google AdMob)</b>. To serve ads, Google collects some data from your device (section 3). <b>In Türkiye, Brazil, South Korea and the United Kingdom, ads are never personalised.</b></li>
   <li>The optional <b>"Remove ads"</b> and <b>special ball design</b> purchases are made through Google Play on Android and the App Store on iPhone (section 4 and the iOS section).</li>
   <li>Google Play Games / Game Center are used only if you choose to join the leaderboards (daily challenge and Light Test) (section 5).</li>
+  <li>The optional daily reminder notification is scheduled <b>only on your device</b>; no server is used (section 6).</li>
   <li>Which companies receive data, and why, is in section 8. The Turkish KVKK information notice is a separate document: <a href="kvkk.html">KVKK Aydınlatma Metni</a>.</li>
   <li>The app is intended for users aged 13 and over and is not directed to children (section 11).</li>
 </ul>
@@ -194,9 +198,11 @@ Contact: <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a><
   <tr><th>AD_ID, ACCESS_ADSERVICES_*</th><td>Advertising ID and Android ad-privacy APIs (Google Mobile Ads SDK)</td></tr>
   <tr><th>com.android.vending.BILLING</th><td>In-app purchase ("Remove ads", ball designs)</td></tr>
   <tr><th>VIBRATE</th><td>Haptic feedback on taps (can be turned off in Settings)</td></tr>
-  <tr><th>WAKE_LOCK</th><td>Background job scheduler of the ads SDK (Android WorkManager); the game sends no notifications</td></tr>
+  <tr><th>POST_NOTIFICATIONS</th><td>Optional daily reminder notification (Android 13+; asked only if you turn it on)</td></tr>
+  <tr><th>RECEIVE_BOOT_COMPLETED, WAKE_LOCK</th><td>Keeping scheduled reminders after the phone restarts and showing them; WAKE_LOCK is also used by the ads SDK's background job scheduler (Android WorkManager)</td></tr>
 </table>
-<p>No location, camera, microphone, contacts or file permission is requested.</p>
+<p>No location, camera, microphone, contacts or file permission is requested. The exact-alarm permission ("Alarms &amp; reminders") is not used.</p>
+<p><b>Daily reminder (optional):</b> If you want, Refleko shows one local notification a day around 7 pm for the daily challenge (e.g. a streak or record reminder). It is scheduled and shown <b>entirely on your device</b>; no server, push service or account is used and no data is transferred. On Android 13+ and iPhone the system permission prompt appears only when you tap "Remind me" or turn it on in Settings; if you decline, the game works the same. You can turn it off any time in Settings → Daily reminder or in your phone's settings.</p>
 
 <h2>7. Share button</h2>
 <p>The "Share" button only hands a text with your score to your phone's share menu; you choose where it goes. The game itself never sends it anywhere.</p>
