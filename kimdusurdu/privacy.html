@@ -21,14 +21,14 @@ Veri sorumlusu / geliştirici: ShadowSquirrel — Nazır Can ALADAĞ (bireysel g
 
 <h2>1. Özet</h2>
 <div class="box"><ul>
-<li>Hesap yoktur. Oyun adınızı, e-postanızı, telefonunuzu ya da konumunuzu istemez.</li>
+<li>Hesap açmanız gerekmez. Oyun gerçek adınızı, e-postanızı, telefonunuzu ya da konumunuzu istemez. İsterseniz odadaki arkadaşlarınızın göreceği bir takma ad yazabilirsiniz.</li>
 <li>Reklam, satın alma, istatistik ve çökme raporu hizmeti yoktur.</li>
 <li>Oyununuz bir sunucudan geçmez. Yalnız arkadaşınızla buluşurken, oda koduyla kilitlenmiş kısa bir bağlantı bilgisi geçici olarak Google Firebase'de durur; içindekini biz de okuyamayız (3. bölüm).</li>
 <li>Arkadaşınızla internetten oynarsanız cihazlar doğrudan birbirine bağlanır. Bunun için IP adresiniz kullanılır (3. bölüm).</li>
 </ul></div>
 
 <h2>2. Cihazınızda kalan bilgiler</h2>
-<p>Ayarlarınız, karakterinizin kılığı, rekorlarınız, albümünüz ve cihazda üretilen rastgele bir oyuncu numarası yalnız cihazınızda (açıksa cihaz yedeğinizde) saklanır. Rastgele numara, bağlantınız koparsa aynı odaya dönebilmeniz içindir; adınıza, telefonunuza ya da reklam kimliğinize bağlı değildir. Uygulamayı kaldırdığınızda bu bilgiler cihazdan silinir.</p>
+<p>Ayarlarınız, karakterinizin kılığı, rekorlarınız, albümünüz ve cihazda üretilen rastgele bir oyuncu numarası yalnız cihazınızda (açıksa cihaz yedeğinizde) saklanır. Yazdığınız takma ad ya da oyun hesabınızdan alınan ad da burada durur; "Adımı sil" düğmesiyle silebilirsiniz. Rastgele numara, bağlantınız koparsa aynı odaya dönebilmeniz içindir; adınıza, telefonunuza ya da reklam kimliğinize bağlı değildir. Uygulamayı kaldırdığınızda bu bilgiler cihazdan silinir.</p>
 
 <h2>3. Arkadaşlarla oynama (isteğe bağlı)</h2>
 <ul>
@@ -36,7 +36,8 @@ Veri sorumlusu / geliştirici: ShadowSquirrel — Nazır Can ALADAĞ (bireysel g
 <li><b>Oda kodu:</b> oda kurunca 8 harflik bir kod çıkar; kodu siz kopyalayıp istediğiniz kişiye yollarsınız. Kodu giren kişinin cihazı IP adresinizi öğrenir, siz de onunkini. Kodu yalnız tanıdığınız kişilere gönderin, herkese açık yerde paylaşmayın.</li>
 <li><b>Buluşma kaydı:</b> iki cihazın birbirini bulabilmesi için oyun, IP adresinizi ve bağlantı kapınızı içeren kısa bir kaydı Google Firebase Realtime Database'e (Belçika) yazar. Kayıt, yalnız oda kodunu bilenin açabileceği biçimde cihazınızda şifrelenir; oda kodu sunucuya gönderilmez. Oda kapanınca kayıt silinir; oyun birden kapanırsa aynı cihazda oyunun sonraki açılışında silinir. Altı saatten eski kayıt yeni katılanlara verilmez. Firebase, bağlantı sırasında her sunucu gibi IP adresinizi görür. Oyun hareketleri ve ses buradan geçmez.</li>
 <li><b>Uzun kod (yedek yol):</b> bu hizmete ulaşılamazsa oyun, IP adresinizi ve bağlantı kapınızı içeren uzun davet ve cevap kodları gösterir; bunları siz elle yollarsınız.</li>
-<li><b>Oyun sırasında:</b> hareketleriniz, kılığınız ve rastgele oyuncu numaranız odadaki cihazlara gider. İnternetten oynarken bu bağlantı şifrelidir; aynı Wi-Fi'da oynarken ev ağınızın içinde kalır.</li>
+<li><b>Oyuncu adı (isteğe bağlı):</b> ad seçerseniz yalnız aynı odadaki kişiler görür. Android'de "Play Games adımı kullan", iPhone'da "Game Center adımı kullan" düğmesine basarsanız Google Play Games ya da Apple Game Center girişi açılır ve oyun oradan yalnız görünen adınızı okur; adı cihazınızda saklar, bize göndermez. Düğmeye basmazsanız bu hizmetlere giriş yapılmaz. Ad seçmezseniz renginizle (ör. "Mavi") görünürsünüz.</li>
+<li><b>Oyun sırasında:</b> hareketleriniz, kılığınız, seçtiyseniz adınız ve rastgele oyuncu numaranız odadaki cihazlara gider. İnternetten oynarken bu bağlantı şifrelidir; aynı Wi-Fi'da oynarken ev ağınızın içinde kalır.</li>
 <li><b>Sesli sohbet (isteğe bağlı):</b> yalnız internetten kurulan odada vardır ve mikrofon kapalı başlar. Mikrofon düğmesine basıp izin verirseniz sesiniz, siz konuşurken, odadaki arkadaşlarınızın cihazlarına şifreli olarak gider; katılanların sesini oda kuranın cihazı ötekilere iletir. Ses kaydedilmez, saklanmaz ve bize ulaşmaz. Düğmeye yeniden basınca ya da uygulamadan çıkınca mikrofon kapanır. Bir kişinin adına dokunarak onu susturabilir, Ayarlar → Ses bölümünden sesli sohbeti tümüyle kapatabilirsiniz.</li>
 <li>Oyunda yazılı sohbet, arkadaş listesi ve yabancılarla eşleşme yoktur; odaya yalnız oda kodunu verdiğiniz kişiler girer.</li>
 </ul>
@@ -49,6 +50,7 @@ Veri sorumlusu / geliştirici: ShadowSquirrel — Nazır Can ALADAĞ (bireysel g
 <ul>
 <li>Cloudflare, Inc. ve Google LLC (ABD): yalnız internetten oda kurarken, 3. bölümdeki adres sorusu (IP adresi).</li>
 <li>Google LLC ve bağlı şirketleri (Firebase Realtime Database, veri yeri Belçika): yalnız internetten oda kurarken ya da katılırken, 3. bölümdeki şifreli buluşma kaydı ve bağlantının IP adresi.</li>
+<li>Google Play Games (Android) ve Apple Game Center (iPhone): yalnız oyun hesabı adınızı kullanmak için düğmeye bastığınızda; giriş kendi politikalarına göre işlenir.</li>
 <li>Google Play: uygulamayı indirmenizi sağlar; Google kendi politikasına göre indirme ve çökme istatistiği tutabilir ve bize toplu rapor gösterebilir.</li>
 <li>GitHub, Inc. (ABD): bu sayfayı barındırır; sayfayı açtığınızda IP adresinizi görür.</li>
 </ul>
@@ -72,14 +74,14 @@ Contact: <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a><
 
 <h2>1. Summary</h2>
 <div class="box"><ul>
-<li>There are no accounts. The game never asks for your name, email, phone number or location.</li>
+<li>You do not need an account. The game never asks for your real name, email, phone number or location. If you like, you can type a nickname that friends in your room will see.</li>
 <li>There are no ads, purchases, analytics or crash-reporting services.</li>
 <li>Your game does not pass through a server. Only while you meet a friend, a short connection record locked with the room code is kept temporarily in Google Firebase; we cannot read what is inside either (section 3).</li>
 <li>If you play with a friend over the internet, the devices connect directly to each other. Your IP address is used for this (section 3).</li>
 </ul></div>
 
 <h2>2. Data kept on your device</h2>
-<p>Your settings, character outfit, records, album and a random player number created on the device are stored only on your device (and in your device backup, if enabled). The random number lets you return to the same room if your connection drops; it is not linked to your name, phone or advertising ID. Uninstalling the app deletes this data from the device.</p>
+<p>Your settings, character outfit, records, album and a random player number created on the device are stored only on your device (and in your device backup, if enabled). The nickname you type, or the name taken from your game account, is also kept here; the "Remove my name" button deletes it. The random number lets you return to the same room if your connection drops; it is not linked to your name, phone or advertising ID. Uninstalling the app deletes this data from the device.</p>
 
 <h2>3. Playing with friends (optional)</h2>
 <ul>
@@ -87,7 +89,8 @@ Contact: <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a><
 <li><b>Room code:</b> when you host a room you get an 8-letter code, which you copy and send to the person you choose. The device of whoever enters it learns your IP address, and yours learns theirs. Send the code only to people you know and do not post it publicly.</li>
 <li><b>Meeting record:</b> so that the two devices can find each other, the game writes a short record containing your IP address and connection port to Google Firebase Realtime Database (Belgium). It is encrypted on your device so that only someone who knows the room code can open it; the room code is not sent to the server. The record is deleted when the room closes; if the game closes suddenly, it is deleted the next time the game is opened on the same device. Records older than six hours are not given to new joiners. Like any server, Firebase sees your IP address while connected. Gameplay and voice do not pass through it.</li>
 <li><b>Long codes (fallback):</b> if this service cannot be reached, the game shows long invite and reply codes that contain your IP address and connection port; you send them yourself.</li>
-<li><b>During play:</b> your movements, outfit and random player number are sent to the devices in the room. Over the internet this connection is encrypted; on the same Wi-Fi it stays inside your home network.</li>
+<li><b>Player name (optional):</b> if you choose a name, only people in the same room see it. If you tap "Use my Play Games name" on Android or "Use my Game Center name" on iPhone, the Google Play Games or Apple Game Center sign-in opens and the game reads only your display name from it; the name is stored on your device and is not sent to us. If you do not tap the button, no sign-in to these services takes place. Without a name you appear by your color (for example "Blue").</li>
+<li><b>During play:</b> your movements, outfit, name (if chosen) and random player number are sent to the devices in the room. Over the internet this connection is encrypted; on the same Wi-Fi it stays inside your home network.</li>
 <li><b>Voice chat (optional):</b> available only in internet rooms, and the microphone starts off. If you tap the microphone button and allow access, your voice is sent, encrypted, to your friends' devices in the room while you speak; the host's device passes on the voices of those who joined. Voice is not recorded, not stored and never reaches us. The microphone turns off when you tap the button again or leave the app. Tap a person's name to mute them, or turn voice chat off completely under Settings → Sound.</li>
 <li>There is no text chat, no friends list and no matching with strangers; only people you give the room code to can join.</li>
 </ul>
@@ -100,6 +103,7 @@ Contact: <a href="mailto:aladagnazircan@gmail.com">aladagnazircan@gmail.com</a><
 <ul>
 <li>Cloudflare, Inc. and Google LLC (USA): only the address query in section 3 (IP address), when creating or joining an internet room.</li>
 <li>Google LLC and its affiliates (Firebase Realtime Database, data location Belgium): only the encrypted meeting record in section 3 and the IP address of the connection, when creating or joining an internet room.</li>
+<li>Google Play Games (Android) and Apple Game Center (iPhone): only when you tap the button to use your game account name; the sign-in is handled under their own policies.</li>
 <li>Google Play: delivers the app; Google may keep install and crash statistics under its own policy and show us aggregate reports.</li>
 <li>GitHub, Inc. (USA): hosts this page and sees your IP address when you open it.</li>
 </ul>
